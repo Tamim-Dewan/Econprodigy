@@ -82,6 +82,35 @@
   .script .tag i{font-style:normal;color:var(--muted);font-weight:600;margin-left:6px}
   .script p{margin:4px 0}
   .script .key{font-weight:700}
+  .a4scroll{overflow-x:auto;padding:6px 0}
+  .a4{width:210mm;height:297mm;box-sizing:border-box;padding:8mm 9mm;margin:0 auto 14px;background:#fff;color:#111;border:1px solid #ccc;box-shadow:0 1px 6px rgba(0,0,0,.08);overflow:hidden;font-size:11.3pt;line-height:1.32;font-family:"Kohinoor Bangla","Noto Sans Bengali",system-ui,sans-serif}
+  .a4 p{margin:0.6mm 0}
+  .a4h{border-bottom:1.5px solid #111;padding-bottom:1.2mm;margin-bottom:1.6mm;font-size:12.5pt;display:flex;justify-content:space-between;gap:4mm}
+  .a4h span{font-size:10.6pt;color:#444}
+  .a4k{background:#eef3ff;border-radius:2mm;padding:1.4mm 2.4mm;margin:1.2mm 0}
+  .a4p{border-left:2.4px solid #2f5bd3;padding:0.6mm 0 0.6mm 2.6mm;margin:1.6mm 0}
+  .a4p .t{font-weight:700;font-size:11.7pt;color:#2f5bd3}
+  .a4p i{float:right;font-style:normal;color:#555;font-size:10.6pt}
+  .a4box{border:1px solid #888;border-radius:2mm;padding:1.4mm 2.4mm;margin:1.6mm 0;font-size:11.0pt}
+  .a4box2{background:#f3f3f1;border-radius:2mm;padding:1.4mm 2.4mm;margin:1.4mm 0;font-size:10.8pt}
+  .a4f{font-size:10.6pt;color:#333;margin-top:1.4mm}
+  .a4q{margin:1.3mm 0;font-size:11.0pt}
+  .a4r{margin:1.2mm 0;font-size:10.8pt;border-bottom:1px dotted #bbb;padding-bottom:0.8mm}
+  .a4flow{margin-top:2mm;font-size:10.8pt}
+  .a4flow table{width:100%;border-collapse:collapse;margin:1mm 0;font-size:10.6pt}
+  .a4flow th,.a4flow td{border:1px solid #999;padding:0.8mm 1.4mm;text-align:left}
+  .a4flow td{height:11mm}
+  .a4mini{font-size:10.0pt;color:#444}
+  @media print{
+    @page{size:A4;margin:0}
+    html,body{background:#fff!important;margin:0!important;padding:0!important}
+    header.top,nav.steps,footer,section.step:not(#step7){display:none!important}
+    #step7>*:not(.a4scroll){display:none!important}
+    .wrap,#step7{margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;max-width:none!important;background:#fff!important}
+    .a4scroll{overflow:visible;padding:0}
+    .a4{margin:0;border:0;box-shadow:none;page-break-after:always;break-after:page}
+    .a4:last-child{page-break-after:auto;break-after:auto}
+  }
 </style>
 </head>
 <body>
@@ -104,8 +133,8 @@
   <a href="#step3"><b>Step 3</b>Position ঠিক করা<br><span class="st done">শেষ</span></a>
   <a href="#step4"><b>Step 4</b>Argument ও role<br><span class="st done">শেষ</span></a>
   <a href="#step5"><b>Step 5</b>Evidence<br><span class="st done">শেষ</span></a>
-  <a href="#step6"><b>Step 6</b>Opposition, Q&amp;A<br><span class="st todo">বাকি</span></a>
-  <a href="#step7"><b>Step 7</b>A4 শিট ও mock<br><span class="st todo">বাকি</span></a>
+  <a href="#step6"><b>Step 6</b>Opposition, Q&amp;A<br><span class="st done">শেষ</span></a>
+  <a href="#step7"><b>Step 7</b>A4 শিট ও mock<br><span class="st done">শেষ</span></a>
 </nav>
 
 <!-- ===================== STEP 1 ===================== -->
@@ -1251,17 +1280,330 @@
 
 <section class="step" id="step6">
   <h2>Step 6: Opposition, rebuttal আর Q&amp;A</h2>
-  <p class="sub">BMBA-র সম্ভাব্য argument ও উত্তর, judge-দের কঠিন প্রশ্ন, ৩ মিনিটের rebuttal কৌশল।</p>
-  <p class="placeholder">এখনো শুরু হয়নি।</p>
+  <p class="sub">Centauri (BMBA) কী বলতে পারে আর তার জবাব, ৩ মিনিটের rebuttal কীভাবে সাজাবেন, আর judge-দের ৬ মিনিটের প্রশ্নোত্তরের প্রস্তুতি। এখানকার নতুন তথ্য ১১ ডিসেম্বর ২০২৬ রাতে যাচাই করা।</p>
+
+  <div class="box idea"><span class="lbl">💡 এই Step-এর তিনটা অংশ, তিনটা score</span>
+  <b>Rebuttal</b> (১৫%): প্রতিপক্ষের যুক্তির তাৎক্ষণিক জবাব। <b>Feasibility</b> আর <b>Quality of evidence</b>: judge-দের Q&amp;A-তে এগুলোই যাচাই হবে। আর Q&amp;A-তে দুজনের মধ্যে প্রশ্ন ভাগ করে নেওয়াটা <b>Chemistry</b>। Opening মুখস্থ করা যায়, এগুলো যায় না। তাই এখানে লক্ষ্য মুখস্থ করা না, <b>উত্তরের কাঠামো</b> মাথায় রাখা।</div>
+
+  <!-- 6.1 -->
+  <h3><span class="n">১</span>প্রতিপক্ষকে চিনুন: BMBA কে, কী চায়</h3>
+  <ul>
+    <li><b>BMBA</b> = Bangladesh Merchant Bankers Association, merchant bank-দের সংগঠন। <b>Merchant bank</b> হলো এমন প্রতিষ্ঠান যারা IPO-র কাজ (<b>issue management</b>), <b>underwriting</b>, <b>portfolio management</b> করে, আর investor-দের margin loan দেয়।</li>
+    <li><b>তাদের স্বার্থ:</b> Margin loan-এর interest তাদের আয়ের একটা উৎস। Ban হলে retail margin-এর আয় বন্ধ। আবার একই সাথে তারাই negative equity-র বোঝা বইছে।</li>
+    <li><b>সভাপতি:</b> Mazeda Khatun। আগস্ট ২০২৫-এ তিনি বলেছিলেন, <b>margin loan সব investor-এর জন্য উপযুক্ত না</b>, আর lender-দের পরিষ্কার recovery plan থাকা উচিত (Daily Star) [S24]।</li>
+    <li><b>ফেব্রুয়ারি ২০২৪-এ</b> merchant bank-রা BSEC-এর কাছে negative equity-র provisioning-এর সময় বাড়াতে চেয়েছিল, আর বলেছিল negative-equity account-এর বিক্রির চাপ বাজার সইতে পারবে না (FE) [S25]।</li>
+  </ul>
+  <div class="box bsec"><span class="lbl">🛡️ এই দুটো তথ্য আমাদের অস্ত্র</span>
+  <b>(১)</b> BMBA-র নিজের সভাপতি মানেন margin সবার জন্য না। তাহলে প্রশ্ন শুধু রেখাটা কোথায় টানা হবে। আমরা বলছি: যিনি ক্ষতি বইতে পারেন না, তাঁর জন্য না।<br>
+  <b>(২)</b> BMBA নিজেই বলেছে negative-equity account-এর বিক্রির চাপ বাজার সইতে পারে না। এটাই প্রমাণ যে retail margin বাজারের জন্য ঝুঁকি, আর ঠিক এই কারণেই আমাদের phase-out একবারে না, ধাপে ধাপে।<br>
+  বলার ভাষা: <i>"BMBA's own president has said margin loans are not suitable for all investors. We agree, and we are drawing that line clearly."</i></div>
+
+  <h4>BMBA-র সম্ভাব্য framing</h4>
+  <p>সম্ভবত ওরা বলবে <b>"Reform, not ban"</b>: ২০২৬-এর নতুন rules সবে চালু হয়েছে, ওগুলোকে সময় দিন, বাজারের development দরকার, Chairman নিজেই liquidity চান। এটাই ওদের সবচেয়ে শক্ত অবস্থান, তাই আমাদের Argument 3 (Forbearance Trap) মূলত এর জবাব।</p>
+
+  <!-- 6.2 -->
+  <h3><span class="n">২</span>BMBA-র সম্ভাব্য ১০টা argument আর আমাদের জবাব</h3>
+  <p>প্রতিটা জবাব ৩০–৪৫ সেকেন্ডের। কাঠামো সবসময় একই: <b>ওরা বলেছে → কিন্তু (প্রমাণ) → তাই আমরা জিতি</b>।</p>
+  <div class="scroll"><table>
+    <tr><th>#</th><th>BMBA বলতে পারে</th><th>আমাদের জবাব</th></tr>
+    <tr><td>১</td><td><b>"Ban না, নতুন rules-কে সময় দিন।"</b> ২০২৬-এর rules সবে চালু হয়েছে।</td><td>নতুন rules ভালো দিকে গেছে (P/E cap, শুধু A/B share, ২৫%-এ forced sale), কিন্তু একটা জিনিস বদলায়নি: <b>ধসের সময় forced sale করবে কি না, সেই সিদ্ধান্ত এখনো regulator-এর হাতে</b>, আর ঠিক তখনই চাপ সবচেয়ে বেশি। ২০১০-এ নিয়মে ১৫০% ছিল, বাস্তবে ২০০–৪০০%; deadline বেড়েছে অন্তত ৬ বার। আর ২০২৬-এর revision Tk 5 lakh-এর সীমা Tk 3 lakh-এ নামিয়ে <b>আরও ছোট investor-কে margin-এ ঢোকাচ্ছে</b>।<br><i>"New rules still leave the hardest decision, selling out small investors in a crash, to a regulator under pressure. A ban removes that decision."</i></td></tr>
+    <tr><td>২</td><td><b>"Ban দিলে forced selling-এ বাজার ধসবে।"</b></td><td>আমাদের প্রস্তাবে কাউকে একসাথে বেচতে বলা হচ্ছে না। <b>Freeze, তারপর বছরে ২৫%</b>, আর investor নিজে ঠিক করবেন কীভাবে কমাবেন: টাকা জমা দিয়ে, dividend দিয়ে, বা অল্প অল্প বিক্রি করে। আর BMBA নিজেই ২০২৪-এ বলেছিল negative-equity account-এর বিক্রির চাপ বাজার সইতে পারে না। <b>মানে retail margin নিজেই বাজারের ওপর ঝুলে থাকা একটা বিক্রির চাপ।</b> আমরা সেটা চার বছরে ধীরে নামাচ্ছি; ওরা সেটা পরের ধস পর্যন্ত ঝুলিয়ে রাখতে চায়।</td></tr>
+    <tr><td>৩</td><td><b>"Liquidity আর turnover কমবে।"</b></td><td>প্রথমত, retail-রা নিজের টাকায় trading চালিয়ে যাবেন, institution আর QPI-রা margin পাবেন। দ্বিতীয়ত, margin ভালো সময়ে কেনার ক্ষমতা বাড়ায়, কিন্তু চাপের সময় forced sale বিক্রির চাপ বাড়ায়। আমরা চাই <b>sustainable liquidity</b>। তৃতীয়ত, BSEC ২০২২-এ জানিয়েছিল turnover-এর ৮০% retail-দের, institution মাত্র ২০%, India-য় ৫৫%। ঘাটতিটা ধারের টাকায় না, institution দিয়ে পূরণ করতে হবে।<br><i>"We do not want less liquidity; we want liquidity that stays in a falling market."</i></td></tr>
+    <tr><td>৪</td><td><b>"Merchant bank-এর ব্যবসা আর চাকরি ঝুঁকিতে।"</b></td><td>Margin পুরো বন্ধ হচ্ছে না: institution আর QPI-দের margin চালু। Merchant bank-এর বাকি ব্যবসা (issue management, underwriting, portfolio management, mutual fund) থাকছে, আর institution-নির্ভর বাজারে এগুলো বাড়বে। আর সত্যি কথা: retail margin এখন তাদের জন্য লাভের না, ক্ষতির উৎস। ৬৬টা merchant bank-এর ২৬টার প্রায় Tk 3,565 crore negative equity-তে আটকে আছে (TBS, ২০২৪) [S12]। <b>এই ban lender-দের balance sheet-ও রক্ষা করে।</b></td></tr>
+    <tr><td>৫</td><td><b>"Investor-এর বেছে নেওয়ার স্বাধীনতা কেড়ে নিচ্ছেন।"</b></td><td>Investor নিজের টাকায় যা খুশি কিনতে পারবেন। বন্ধ শুধু ধার করে কেনা। আর BSEC আগে থেকেই সীমা টানে: Tk 3 lakh-এর নিচে margin নেই, G/N/Z share-এ margin নেই। কেউ এগুলোকে স্বাধীনতা হরণ বলে না। তাছাড়া এই ক্ষতি investor-এ থেমে থাকে না, broker আর bank-এর টাকায় ছড়ায় (Argument 2)। <b>যে সিদ্ধান্তের দাম অন্যরা দেয়, সেটা পুরোপুরি ব্যক্তিগত পছন্দ না।</b></td></tr>
+    <tr><td>৬</td><td><b>"সমস্যা margin না, manipulation আর দুর্বল company।"</b></td><td>Manipulation আর দুর্বল company আসল সমস্যা, আমরা মানি, আর BSEC সেগুলোর বিরুদ্ধেও কাজ করছে। কিন্তু margin সেগুলোকে বড় করে: ধার করা টাকা গুজবের পেছনে আরও বেশি দৌড়ায়, আর ধসের সময় আরও বেশি ক্ষতি করে। ২০২৬-এর rules এখন শুধু A/B share-এ margin দেয়, তবু প্রতি চারটা account-এ একটা negative equity-তে। <b>একটা সমস্যা থাকলে আরেকটা সমাধান না করার যুক্তি হয় না।</b></td></tr>
+    <tr><td>৭</td><td><b>"আপনাদের Chairman তো margin loose করছেন!"</b></td><td>Chairman ঠিক কী বলেছেন: <b>"The fundamental weakness of Bangladesh's stock market is that it has historically been dominated by retail investors."</b> (TBS, জুলাই ২০২৬) [S7]। ২০২৬-এর revision শেয়ারের মান কড়া করেছে (P/E ৪০, A/B only, ২৫%-এ forced sale)। আমাদের প্রস্তাব একই দিকে এক ধাপ: <b>কোন share থেকে, কে ধার নেবে</b>।</td></tr>
+    <tr><td>৮</td><td><b>"পৃথিবীর কোনো দেশ retail margin ban করেনি।"</b></td><td>সৎভাবে মানুন: বড় কোনো বাজারে পুরো ban নেই। কিন্তু অনেক বাজার <b>কে margin পাবে তা সীমিত করে</b>। যেমন China-য় margin account-এর জন্য আগের ২০ trading day-তে গড়ে অন্তত ৫ লাখ yuan-এর securities থাকতে হয় (Caixin, ২০২০) [S26]। আমাদের QPI সেই ধারণারই কাছাকাছি। আর তুলনার মাপকাঠি আমাদের নিজের ইতিহাস: এখানে regulator চাপের মুখে forced sale বন্ধ রেখেছে, deadline অন্তত ৬ বার বাড়িয়েছে। <b>যে দেশে নিয়ম চাপে বাঁকে, সেখানে স্পষ্ট রেখা দরকার।</b></td></tr>
+    <tr><td>৯</td><td><b>"এটা বৈষম্য: ধনীরা ধার পাবে, গরিবরা পাবে না।"</b></td><td><b>"Protection is proportional to vulnerability."</b> Driving licence ছাড়া গাড়ি চালাতে না দেওয়া বৈষম্য না, নিরাপত্তা। Tk 1 crore-এর portfolio ৩০% লোকসান সামলাতে পারে, Tk 3 lakh-এর investor-এর কাছে ওটা জীবনের সঞ্চয়। ছোট investor-রা mutual fund আর ETF-এর মাধ্যমে বাজারে থাকছেন, ঝুঁকি ছড়ানো অবস্থায়।</td></tr>
+    <tr><td>১০</td><td><b>"মানুষ লুকিয়ে ধার নেবে: আত্মীয়, personal loan, অনানুষ্ঠানিক lender।"</b></td><td>ঝুঁকিটা সত্যি, তাই তিনটা ব্যবস্থা: <b>(ক)</b> retail BO account-এর share ঋণের জামানত (<b>pledge</b>) হিসেবে রাখা যাবে না, আর share pledge CDBL-এ নিবন্ধিত হয়, তাই নজর রাখা যায়। <b>(খ)</b> Bangladesh Bank-এর circular: bank-এর টাকা broker বা merchant bank-এর মাধ্যমে retail margin-এ যাবে না। <b>(গ)</b> Personal loan-এ share জামানত থাকে না, তাই দাম পড়লে forced sale হয় না, <b>spiral তৈরি হয় না</b>। আমাদের লক্ষ্য systemic ঝুঁকি থামানো, আর সেটা হয়।</td></tr>
+  </table></div>
+  <div class="box verify"><span class="lbl">⚠️ সাবধানতা</span>
+  China-র নিয়মের source ২০২০-এর একটা Caixin প্রতিবেদন; বর্তমান নিয়ম বদলে থাকতে পারে, তাই বলবেন "China has used an asset threshold for margin accounts"। আর জেনে রাখুন, BMBA উল্টো উদাহরণ দিতে পারে: <b>US-এ FINRA ২০২৬-এ day trader-দের জন্য পুরোনো $25,000 সীমা তুলে দিয়েছে</b> [S27]। জবাব: "US has deep institutional markets and enforces margin calls; our history shows we do not. Context decides the tool."</div>
+
+  <!-- 6.3 -->
+  <h3><span class="n">৩</span>৩ মিনিটের Rebuttal: কীভাবে সাজাবেন</h3>
+  <p>Rebuttal মানে নতুন argument না, <b>ওদের সবচেয়ে শক্ত ২–৩টা কথা ভেঙে দেওয়া</b> আর দেখানো যে তারপরও আমাদের case দাঁড়িয়ে আছে। সবকিছুর জবাব দিতে গেলে কোনোটাই ভালো হয় না।</p>
+
+  <h4>ধাপ ১: শোনার সময় নোট (Flow sheet)</h4>
+  <p>Centauri-র opening চলার সময় <b>rebuttal দেবেন না এমন সঙ্গী</b> একটা কাগজে তিন কলামে লিখবেন, rebuttal speaker শুনবেন আর ভাববেন:</p>
+  <div class="scroll"><table>
+    <tr><th>ওদের দাবি (এক লাইনে)</th><th>ওদের প্রমাণ / সংখ্যা</th><th>আমাদের জবাব কোন নম্বর (উপরের table)</th></tr>
+    <tr><td>যেমন: "Reform, not ban"</td><td>২০২৬ rules নতুন</td><td>১ + Argument 3</td></tr>
+    <tr><td>&nbsp;</td><td></td><td></td></tr>
+  </table></div>
+  <p>Opening শেষ হলে দুজনে ৩০ সেকেন্ডে ঠিক করুন কোন <b>২–৩টা</b> ধরবেন। বাছাইয়ের নিয়ম: যেটা judge-দের মনে সবচেয়ে বেশি দাগ কেটেছে, আর যেটা আমাদের case-কে সরাসরি আঘাত করে।</p>
+
+  <h4>ধাপ ২: সময় ভাগ</h4>
+  <div class="scroll"><table>
+    <tr><th>সময়</th><th>কী বলবেন</th></tr>
+    <tr><td>০:০০–০:১৫</td><td>Signpost: "Our opponents made three claims. Let me take them in turn."</td></tr>
+    <tr><td>০:১৫–১:০০</td><td>ওদের ১ নম্বর পয়েন্ট: ওরা বলেছে → কিন্তু → তাই</td></tr>
+    <tr><td>১:০০–১:৪৫</td><td>ওদের ২ নম্বর পয়েন্ট</td></tr>
+    <tr><td>১:৪৫–২:৩০</td><td>ওদের ৩ নম্বর পয়েন্ট (না থাকলে Feasibility-র কোনো প্রশ্নের জবাব)</td></tr>
+    <tr><td>২:৩০–৩:০০</td><td><b>Weighing</b> আর শেষ লাইন (নিচে)</td></tr>
+  </table></div>
+
+  <h4>ধাপ ৩: Weighing, শেষ ৩০ সেকেন্ড</h4>
+  <p><b>Weighing</b> মানে judge-কে বলে দেওয়া কেন আমাদের যুক্তি বেশি ভারী। সবচেয়ে কার্যকর কৌশল <b>"Even if…"</b>: ওদের কথা কিছুটা সত্যি ধরে নিয়েও দেখান আমরা জিতি।</p>
+  <div class="box bsec"><span class="lbl">🛡️ শেষ ৩০ সেকেন্ডের ছাঁচ</span>
+  <i>"Even if turnover falls for a while, even if some merchant banks earn less, ask what the other side offers: the same rules that have bent in every crash since 2010, with one in four margin accounts already underwater. We offer a phased, predictable line, built on BSEC's own 2030 roadmap. Negative equity is the cost of not banning. We urge you to propose."</i><br>
+  বাংলায় মূল কথা: ওদের কথা কিছুটা সত্যি হলেও, ওরা দিচ্ছে সেই একই নিয়ম যা প্রতিটা ধসে বেঁকেছে; আমরা দিচ্ছি ধাপে ধাপে একটা স্পষ্ট রেখা।</div>
+
+  <h4>Rebuttal-এর পাঁচ নিয়ম</h4>
+  <ol>
+    <li><b>ওদের কথা ঠিকভাবে বলুন</b>, তারপর জবাব দিন। ভুলভাবে বললে judge-রা ধরবেন।</li>
+    <li><b>প্রতিটা জবাবে একটা প্রমাণ</b> (Step 5-এর ৫টা সংখ্যার কোনো একটা)।</li>
+    <li><b>নতুন argument শুরু করবেন না</b>, শুধু জবাব আর weighing।</li>
+    <li><b>ওরা যা বলেনি, তার জবাব দেবেন না</b>। সময় নষ্ট।</li>
+    <li><b>শান্ত গলায়</b>: "Our opponents raise a fair concern, but…" আক্রমণাত্মক সুর নম্বর কমায়।</li>
+  </ol>
+
+  <!-- 6.4 -->
+  <h3><span class="n">৪</span>Judge-দের সম্ভাব্য প্রশ্ন আর ৩০ সেকেন্ডের উত্তর</h3>
+  <p>নিয়ম: <b>প্রথম বাক্যেই সরাসরি উত্তর</b>, তারপর একটা কারণ বা প্রমাণ, তারপর থামুন। কে উত্তর দেবেন সেটা পাশে লেখা (Step 4-এর ভাগ অনুযায়ী)।</p>
+  <details><summary>১. BSEC তো market development-এরও দায়িত্বে। Ban দিলে development কীভাবে হবে? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>Development মানে টেকসই বাজার, শুধু বেশি trading না। বারবার ধসে investor চলে যান: BO account এক দশকে প্রায় অর্ধেক হয়ে গেছে (CDBL)। আমাদের framework institution, pension fund আর mutual fund আনার সাথে যুক্ত, যেটা Chairman নিজেও চান। Protection-ই development-এর পূর্বশর্ত।</p></details>
+  <details><summary>২. চালু margin loan আর negative equity-র কী হবে? <span style="color:var(--muted);font-weight:400">(Speaker 1)</span></summary>
+  <p>চালু loan এপ্রিল ২০২৭-এ freeze, তারপর ৭৫ → ৫০ → ২৫ → ২০৩০-এ শূন্য। Negative equity মেটাবে BSEC-এর বিদ্যমান ২০৩০ plan: ২০২৭ থেকে বছরে ২৫% provisioning। নভেম্বর ২০২৬-এর সিদ্ধান্তে এই account-এ interest বা fee নেই, আর investor এর দাবির জন্য দায়ী না। বোঝা lender-এর, bailout নেই।</p></details>
+  <details><summary>৩. কার্যকর করবেন কীভাবে, নজরদারি কে করবে? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>BSEC Margin Rules সংশোধন করবে, যেভাবে ২০২৫ আর ২০২৬-এ করেছে। নজরদারি: broker আর merchant bank প্রতি quarter-এ BSEC-কে retail margin balance জানাবে; CDBL-এর pledge record দিয়ে মেলানো যাবে; Bangladesh Bank bank-এর টাকার দিকটা দেখবে। নিয়ম ভাঙলে licence-এ penalty, যেটা BSEC-এর বিদ্যমান ক্ষমতা।</p></details>
+  <details><summary>৪. অন্য কোনো দেশ কি এটা করেছে? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>পুরো ban কেউ করেনি, সৎভাবে মানুন। কিন্তু অনেক বাজার যোগ্যতার শর্ত দেয়: China margin account-এর জন্য সম্পদের ন্যূনতম সীমা ব্যবহার করেছে। আমাদের QPI একই ধারণা। পার্থক্য হলো বাংলাদেশের ইতিহাস: এখানে চাপের মুখে forced sale বন্ধ রাখা হয়েছে, deadline অন্তত ৬ বার বেড়েছে। তাই এখানে আরও স্পষ্ট রেখা দরকার।</p></details>
+  <details><summary>৫. Retail কে, কীভাবে ঠিক করবেন? মানুষ institution সেজে ফাঁক গলবে না? <span style="color:var(--muted);font-weight:400">(Speaker 1)</span></summary>
+  <p>Retail = যে individual QPI না। QPI: নিজের portfolio ≥ Tk 1 crore ও ৩ বছরের রেকর্ড, অথবা licensed professional; broker বছরে একবার যাচাই করবে। ফাঁক বন্ধ করতে: individual-এর নামসর্বস্ব company বা joint account retail ধরা হবে; BO account NID-র সাথে যুক্ত, তাই আসল মালিক (<b>beneficial owner</b>) দেখা যায়।</p></details>
+  <details><summary>৬. Tk 1 crore কেন? সংখ্যাটা তো ইচ্ছামতো। <span style="color:var(--muted);font-weight:400">(Speaker 1)</span></summary>
+  <p>যেকোনো সীমাই কিছুটা ইচ্ছামতো, Tk 3 lakh-ও তাই। নীতিটা হলো loss-absorbing capacity: যিনি ৩০–৪০% লোকসান সামলে টিকে থাকতে পারেন। Consultation-এর সময় BSEC সংখ্যাটা ঠিক করতে পারে, নীতিটা বদলাবে না।</p></details>
+  <details><summary>৭. Phase-out চলার সময় বাজার ধসলে কী করবেন? আবার সময় বাড়াবেন? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>না, আর এটাই আমাদের মূল কথা। Schedule rules-এ লেখা থাকবে, সাময়িক circular-এ না। বর্তমান margin call আর forced sale নিয়ম চালু থাকবে। আর ধসের সময় retail margin যত কম থাকবে, spiral তত ছোট হবে। যত দিন যায়, phase-out ধসের ঝুঁকি কমায়।</p></details>
+  <details><summary>৮. কেউ বছরের ২৫% কমাতে না পারলে? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>Deadline-এর তিন মাস আগে broker নোটিশ দেবে। তারপরও না কমালে broker শেষ quarter জুড়ে অল্প অল্প করে ঘাটতিটুকু বিক্রি করবে, একদিনে না। বাকি account স্বাভাবিক নিয়মে চলবে।</p></details>
+  <details><summary>৯. Ratio ১:০.৫-এ নামালেই তো হয়, ban কেন? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>Ratio কমালে ঝুঁকি ছোট হয়, কিন্তু মূল সমস্যা থাকে: ধসের সময় forced sale-এর সিদ্ধান্ত। আর ratio জিনিসটাই চাপে বদলানো যায়। ২০১০-এ নিয়মে ১৫০% ছিল, বাস্তবে ২০০–৪০০%। <b>A ratio can be relaxed under pressure; a clear line cannot.</b></p></details>
+  <details><summary>১০. Bank-এর টাকার নিয়ন্ত্রণ তো Bangladesh Bank-এর। আপনারা কি এখতিয়ারের বাইরে যাচ্ছেন? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>না। Margin Rules পুরোপুরি BSEC-এর এখতিয়ার। Bank-এর দিকটা Bangladesh Bank-এর circular দিয়ে হবে, আমরা শুধু coordination চাইছি। Bangladesh Bank আগে থেকেই bank-এর capital market exposure capital-এর ২৫%-এ সীমিত রাখে [S23], মানে এই ধরনের নিয়ন্ত্রণ তার কাছে নতুন না।</p></details>
+  <details><summary>১১. সফল হলো কি না, কীভাবে মাপবেন? <span style="color:var(--muted);font-weight:400">(Speaker 1)</span></summary>
+  <p>চারটা মাপকাঠি (<b>KPI</b>): (১) ২০২৭-এর পর নতুন negative-equity account শূন্য; (২) turnover-এ institution-এর ভাগ ২০% থেকে বাড়ছে; (৩) mutual fund আর ETF-এ retail বিনিয়োগ বাড়ছে; (৪) বড় পতনের সময় দামের ওঠানামা (<b>volatility</b>) কম। BSEC প্রতি বছর অগ্রগতি প্রকাশ করবে।</p></details>
+  <details><summary>১২. এটা Currency-র সাথে কীভাবে যুক্ত? <span style="color:var(--muted);font-weight:400">(Speaker 2)</span></summary>
+  <p>সরাসরি যোগ ছোট, আমরা বাড়িয়ে বলব না। স্থির, institution-নির্ভর বাজার foreign portfolio investor টানে, আর সেই investment আসে বৈদেশিক মুদ্রায়। অস্থির, ধারনির্ভর বাজার তাদের দূরে রাখে।</p></details>
+  <details><summary>১৩. ছোট investor-রা কি বাজার ছেড়ে চলে যাবেন না? <span style="color:var(--muted);font-weight:400">(Speaker 1)</span></summary>
+  <p>যাঁরা ধার ছাড়া টিকতে পারেন না, তাঁরা এখনই সবচেয়ে বেশি ক্ষতিগ্রস্ত: প্রতি চারজনে একজন negative equity-তে। নিজের টাকায় trading চালু থাকছে, আর mutual fund ও ETF-এ ঝুঁকি কম। বারবার ধসই investor-দের তাড়িয়েছে; স্থির বাজার তাঁদের ফেরাবে।</p></details>
+  <details><summary>১৪. BMBA-র সদস্যদের ক্ষতি কে পূরণ করবে? <span style="color:var(--muted);font-weight:400">(Speaker 1)</span></summary>
+  <p>যে ক্ষতি ইতিমধ্যে হয়ে গেছে, সেটা ban-এর কারণে না; BSEC-এর ২০৩০ plan সেটা ধাপে ধাপে মেটানোর সময় দিচ্ছে। Ban বরং নতুন ক্ষতি থামায়। ৬৬টা merchant bank-এর ২৬টার Tk 3,565 crore ইতিমধ্যে আটকে আছে; retail margin তাদের জন্যও লোকসানের ব্যবসা হয়ে গেছে।</p></details>
+
+  <!-- 6.5 -->
+  <h3><span class="n">৫</span>Q&amp;A-র আচরণ: নম্বর বাঁচানোর কৌশল</h3>
+  <ul>
+    <li><b>না জানলে:</b> "আমি জানি না" বলবেন না, বানিয়েও বলবেন না। বলুন: <i>"We would need to verify the exact figure, but the principle is…"</i></li>
+    <li><b>ছোট কথা মেনে নিন:</b> "That is a fair point. Even so…" মানলে বিশ্বাসযোগ্যতা বাড়ে, judge-রা এটা পছন্দ করেন।</li>
+    <li><b>৩০ সেকেন্ড:</b> লম্বা উত্তর মানে কম প্রশ্ন, আর বেশি ভুলের সুযোগ।</li>
+    <li><b>ভাগাভাগি:</b> উপরের নাম অনুযায়ী উত্তর দিন। সঙ্গী আটকে গেলে: <i>"If I may add…"</i>। একসাথে কথা শুরু করবেন না।</li>
+    <li><b>Role-এ থাকুন:</b> সবসময় "we at BSEC", "the Commission"। "আমার মনে হয়" না।</li>
+  </ul>
+
+  <!-- 6.6 -->
+  <h3><span class="n">৬</span>নতুন শব্দ (Glossary)</h3>
+  <div class="scroll"><table>
+    <tr><th>Term</th><th>মানে</th></tr>
+    <tr><td>Merchant bank</td><td>IPO, underwriting, portfolio management আর margin loan-এর ব্যবসা করা প্রতিষ্ঠান</td></tr>
+    <tr><td>Issue management</td><td>Company-র IPO-র কাগজপত্র আর প্রক্রিয়া সামলানো</td></tr>
+    <tr><td>Underwriting</td><td>IPO-র share বিক্রি না হলে বাকিটা কিনে নেওয়ার নিশ্চয়তা দেওয়া</td></tr>
+    <tr><td>Portfolio management</td><td>অন্যের টাকা পেশাদারভাবে বিনিয়োগ করা</td></tr>
+    <tr><td>Pledge</td><td>ঋণের জামানত হিসেবে share বন্ধক রাখা</td></tr>
+    <tr><td>Beneficial owner</td><td>কাগজে যার নামই থাকুক, আসল মালিক</td></tr>
+    <tr><td>Flow sheet</td><td>Debate-এ প্রতিপক্ষের যুক্তি আর নিজের জবাব লেখার নোট-কাগজ</td></tr>
+    <tr><td>Signpost</td><td>শ্রোতাকে আগে জানিয়ে দেওয়া কী কী বলবেন</td></tr>
+    <tr><td>Weighing</td><td>কেন আমাদের যুক্তি বেশি গুরুত্বপূর্ণ, সেটা তুলনা করে দেখানো</td></tr>
+    <tr><td>"Even if" technique</td><td>প্রতিপক্ষের কথা কিছুটা মেনে নিয়েও নিজের জয় দেখানো</td></tr>
+    <tr><td>KPI</td><td>Key Performance Indicator, সাফল্য মাপার সূচক</td></tr>
+    <tr><td>Volatility</td><td>দামের ওঠানামার মাত্রা</td></tr>
+  </table></div>
+
+  <!-- 6.7 -->
+  <h3><span class="n">৭</span>Self-check</h3>
+  <details><summary>BMBA-র সবচেয়ে শক্ত framing কী হবে, আর আমাদের জবাব কোন argument?</summary>
+  <p>"Reform, not ban: নতুন rules-কে সময় দিন।" জবাব Argument 3: নতুন rules-ও ধসের সময় forced sale-এর সিদ্ধান্ত চাপে থাকা regulator-এর হাতে রাখে; ban সিদ্ধান্তটাই সরিয়ে দেয়।</p></details>
+  <details><summary>BMBA-র নিজের কোন দুটো কথা আমাদের পক্ষে যায়?</summary>
+  <p>সভাপতি Mazeda Khatun (আগস্ট ২০২৫): margin loan সব investor-এর জন্য উপযুক্ত না। আর ফেব্রুয়ারি ২০২৪-এ merchant bank-রা বলেছিল negative-equity account-এর বিক্রির চাপ বাজার সইতে পারবে না।</p></details>
+  <details><summary>"কোনো দেশ ban করেনি" প্রশ্নের সৎ উত্তর?</summary>
+  <p>পুরো ban কেউ করেনি। কিন্তু অনেকে যোগ্যতার শর্ত দেয় (China-র সম্পদের সীমা), যেটা আমাদের QPI-র মতো। আর বাংলাদেশে নিয়ম চাপে বেঁকেছে, তাই এখানে স্পষ্ট রেখা দরকার।</p></details>
+  <details><summary>Rebuttal-এর শেষ ৩০ সেকেন্ডে কী করবেন?</summary>
+  <p>Weighing, "even if" দিয়ে: ওদের কথা কিছুটা সত্যি হলেও ওরা দিচ্ছে সেই নিয়ম যা প্রতিটা ধসে বেঁকেছে; আমরা দিচ্ছি ধাপে ধাপে স্পষ্ট রেখা। শেষ লাইন: "Negative equity is the cost of not banning."</p></details>
+  <details><summary>Phase-out-এর সময় ধস হলে সময় বাড়াবেন?</summary>
+  <p>না। Schedule rules-এ লেখা, বর্তমান margin call/forced sale নিয়ম চালু, আর retail margin যত কমে ধসের ঝুঁকিও তত কমে। সময় বাড়ালে আমাদের Forbearance Trap যুক্তিটাই ভেঙে যায়।</p></details>
+
+  <!-- Sources -->
+  <h3><span class="n">S</span>Sources (Step 6, নতুন)</h3>
+  <ol class="srcs">
+    <li value="24">[S24] The Daily Star, "No margin loan for stock investment below Tk 5 lakh", ২০ আগস্ট ২০২৫ (BMBA সভাপতি Mazeda Khatun). <a href="https://www.thedailystar.net/business/news/no-margin-loan-stock-investment-below-tk-5-lakh-3967321">thedailystar.net</a></li>
+    <li value="25">[S25] Financial Express, "Merchant banks insist on pushing back time to fix negative equity", ৮ ফেব্রু ২০২৪. <a href="https://thefinancialexpress.com.bd/stock/merchant-banks-insist-on-pushing-back-time-to-fix-negative-equity">thefinancialexpress.com.bd</a></li>
+    <li value="26">[S26] Caixin, "Securities watchdogs struggle against illegal trading, highlights regulatory shortcomings", ১০ জুলাই ২০২০ (China-র margin account-এর যোগ্যতা). <a href="https://www.caixinglobal.com/2020-07-10/securities-watchdogs-struggle-against-illegal-trading-highlights-regulatory-shortcomings-101578390.html">caixinglobal.com</a></li>
+    <li value="27">[S27] FINRA, Regulatory Notice 26-10, intraday margin standards replacing the day-trading margin requirements, ২০২৬. <a href="https://www.finra.org/rules-guidance/notices/26-10">finra.org</a></li>
+  </ol>
 </section>
 
 <section class="step" id="step7">
   <h2>Step 7: A4 শিট আর mock</h2>
-  <p class="sub">প্রত্যেকের এক পাতার নোট, ঘড়ি ধরে পুরো debate অনুশীলন।</p>
-  <p class="placeholder">এখনো শুরু হয়নি।</p>
+  <p class="sub">দুজনের জন্য একটা করে A4 শিট, print করার জন্য তৈরি (একই ফোল্ডারে <b>A4_Notes_Print.pdf</b>), আর বাকি সময়ে কী অনুশীলন করবেন তার পরিকল্পনা। Team-এর সিদ্ধান্ত: <b>rebuttal দেবেন Speaker 2</b>; শিট বাংলায়, technical term আর মুখস্থ লাইন English-এ।</p>
+
+  <div class="box verify"><span class="lbl">⚠️ নিয়ম: "One A4 sheet of paper for notes… along with pens/pencils"</span>
+  প্রতিটা শিট দুই পিঠে: <b>সামনে</b> opening (সবচেয়ে জরুরি), <b>পেছনে</b> Q&amp;A আর rebuttal। একটা কাগজের দুই পিঠ = এক sheet, তাই নিয়মের মধ্যে পড়ার কথা। তবু সন্দেহ হলে organiser-কে জিজ্ঞেস করুন; শুধু এক পিঠ allowed হলে সামনের পিঠটাই যথেষ্ট। Laptop বা phone নেওয়া যাবে না, কলম নেওয়া যাবে: Centauri-র কথা শিটের ফাঁকা জায়গায় লিখবেন।</div>
+
+  <h3><span class="n">১</span>Print করার নিয়ম</h3>
+  <ul>
+    <li><b>A4_Notes_Print.pdf</b> খুলুন: ৪ পাতা। Printer-এ <b>"Two-sided / Duplex, flip on long edge"</b> বাছুন, তাহলে পাতা ১+২ = Speaker 1-এর শিট, পাতা ৩+৪ = Speaker 2-এর শিট।</li>
+    <li>Duplex না থাকলে: পাতা ১ আর ৩ print করুন, কাগজ উল্টে আবার ঢুকিয়ে পাতা ২ আর ৪।</li>
+    <li>Scale <b>100% / Actual size</b> রাখুন, "Fit to page" না।</li>
+    <li>Printer না থাকলে: নিচের শিট দেখে হাতে লিখুন, শুধু <b>মোটা অক্ষরের অংশ</b> আর সংখ্যাগুলো।</li>
+  </ul>
+
+  <h3><span class="n">২</span>A4 শিট (preview)</h3>
+  <p style="font-size:14px;color:var(--muted)">নিচের চারটা পাতা আসল A4 মাপে বানানো। ফোনে ছোট দেখাবে, পাশে scroll করে দেখুন; print-এর জন্য PDF ব্যবহার করুন।</p>
+
+  <div class="a4scroll">
+  <!-- ===== SPEAKER 1 FRONT ===== -->
+  <div class="a4">
+    <div class="a4h"><div><b>SPEAKER 1</b> · BSEC (Proposition) · Motion 11: Ban retail margin loans </div><span>সামনে · Opening ০:০০–৩:২৫</span></div>
+    <div class="a4k">মূল লাইন: <b>"We are not shutting the market; we are moving its risk to those who can carry it."</b></div>
+
+    <div class="a4p"><span class="t">১ · HOOK</span><i>০:০০–০:২৫</i>
+      <p>সম্মানিত বিচারকমণ্ডলী, <b>"one in four."</b></p>
+      <p>BSEC progress report, <b>৩০ মে ২০২৬</b>: <b>১,৩১,৫২৪</b> margin account-এর মধ্যে <b>৩৬,৬১০</b> negative equity-তে।</p>
+      <p>সহজ ভাষায়: সব share বেচলেও loan শোধ হবে না। এঁরা trader না, সাধারণ সঞ্চয়কারী।</p></div>
+
+    <div class="a4p"><span class="t">২ · FRAMING</span><i>০:২৫–১:১৫</i>
+      <p>আমরা <b>BSEC</b>। Dual mandate: investor protection + market development। <b>"Protection is the precondition for development."</b></p>
+      <p><b>Retail</b> = নিজের সঞ্চয় খাটানো individual। <b>ছাড়:</b> institution + <b>QPI</b> (নিজের portfolio ≥ <b>Tk 1 crore</b> + <b>৩ বছর</b>, অথবা licensed professional)।</p>
+      <p><b>Retail Margin Phase-Out Framework, 2027–2030:</b> এপ্রিল ২০২৭ থেকে নতুন retail margin loan বন্ধ; চালু loan ২০৩০-এর মধ্যে ধাপে শেষ। "My partner will explain how."</p>
+      <p><b>"We are not shutting the market; we are moving its risk to those who can carry it."</b></p></div>
+
+    <div class="a4p"><span class="t">৩ · ARG 1: INVESTOR PROTECTION</span><i>১:১৫–২:১৫</i>
+      <p><b>Claim:</b> "Retail investors cannot carry leveraged losses."</p>
+      <p><b>Mechanism:</b> ১:১ margin-এ দাম ২৫% পড়লে নিজের টাকা অর্ধেক → <b>margin call</b> → বাড়তি টাকা নেই → broker বেচে দেয় → কাগজের লোকসান আসল।</p>
+      <p>Professional: research + বাড়তি পুঁজি। Retail: কোনোটাই নেই। → তাই চারজনে একজন negative equity-তে।</p>
+      <p><b>Impact:</b> Investor protection = BSEC-এর আইনি দায়িত্বের প্রথম অংশ।</p></div>
+
+    <div class="a4p"><span class="t">৪ · ARG 2: SYSTEMIC RISK</span><i>২:১৫–৩:১৫</i>
+      <p><b>Claim:</b> "Retail margin turns a fall into a crash, and spreads the damage."</p>
+      <p>① একই share → একসাথে margin call → একসাথে বিক্রি → দাম আরও পড়ে = <b>spiral</b></p>
+      <p>② শোধ না হলে লোকসান lender-এর (broker, merchant bank): exposure <b>Tk 10,978 cr</b>, provision মাত্র <b>Tk 3,668 cr</b> (BSEC, মে ২০২৬)</p>
+      <p>③ টাকা কোথা থেকে? <b>"As BMBA's own president has said, merchant banks borrow from banks and NBFIs to lend to investors."</b></p>
+      <p>"We are not claiming margin loans will sink the banking system… money from a banking sector already under stress should not fund retail leverage." = <b>credit risk</b></p></div>
+
+    <div class="a4p"><span class="t">৫ · HANDOFF</span><i>৩:১৫–৩:২৫</i>
+      <p><b>"The problem is clear. But why a ban, and not simply tighter rules? My partner will answer that."</b></p></div>
+
+    <div class="a4box"><b>৫টা সংখ্যা + source</b> (মুখে source বলুন)<br>
+      ① ৩৬,৬১০ / ১,৩১,৫২৪ negative equity · BSEC, ৩০ মে ২০২৬<br>
+      ② Tk 10,978 cr exposure, Tk 3,668 cr provision · BSEC, মে ২০২৬<br>
+      ③ ২০১০: নিয়মে ১৫০%, বাস্তবে ২০০–৪০০% · TBS ২০২৪<br>
+      ④ Deadline <b>অন্তত</b> ৬ বার বাড়ানো · FE জুলাই ২০২৬<br>
+      ⑤ Turnover ৮০% retail / ২০% institution, India ৫৫% · BSEC, <b>২০২২</b>
+    </div>
+    <div class="a4f">⏱ Speaker 2 বলার সময় ঘড়ি দেখুন: <b>৩:০০-এ এক আঙুল</b> তুলে ইশারা। Centauri-র opening-এ পেছনের পাতার flow sheet-এ নোট নিন।</div>
+  </div>
+
+  <!-- ===== SPEAKER 1 BACK ===== -->
+  <div class="a4">
+    <div class="a4h"><div><b>SPEAKER 1</b> · পেছনে · Q&amp;A (আমার প্রশ্ন) + Flow sheet </div><span>উত্তর ≤ ৩০ সেকেন্ড: আগে সরাসরি উত্তর, তারপর ১টা প্রমাণ</span></div>
+
+    <div class="a4q"><b>চালু loan আর negative equity?</b> এপ্রিল ২০২৭-এ freeze → ৭৫% → ৫০% → ২৫% → ২০৩০-এ শূন্য। Negative equity: BSEC-এর ২০৩০ plan, ২০২৭ থেকে বছরে ২৫% provisioning। Nov ২০২৬ নিয়মে interest/fee নেই, investor দায়ী না। <b>বোঝা lender-এর, bailout নেই।</b> "Negative equity is the cost of not banning."</div>
+    <div class="a4q"><b>Retail কে? ফাঁক গলবে না?</b> Retail = যে individual QPI না। QPI: ≥ Tk 1 crore + ৩ বছর, বা licensed professional; broker বছরে যাচাই করবে। নামসর্বস্ব company/joint account = retail। BO account NID-যুক্ত → <b>beneficial owner</b> দেখা যায়।</div>
+    <div class="a4q"><b>Tk 1 crore কেন?</b> সব সীমাই কিছুটা ইচ্ছামতো, Tk 3 lakh-ও। নীতি = <b>loss-absorbing capacity</b>। সংখ্যা consultation-এ ঠিক হবে, নীতি না।</div>
+    <div class="a4q"><b>বৈষম্য না?</b> <b>"Protection is proportional to vulnerability."</b> Driving licence-এর মতো। নিজের টাকায় trading চালু; mutual fund/ETF খোলা।</div>
+    <div class="a4q"><b>ছোট investor চলে যাবে না?</b> ধারে যাঁরা ঢোকেন তাঁরাই এখন সবচেয়ে ক্ষতিগ্রস্ত (চারজনে একজন)। বারবার ধসই তাড়িয়েছে; স্থির বাজার ফেরাবে।</div>
+    <div class="a4q"><b>BMBA-র ক্ষতি কে পূরণ করবে?</b> পুরোনো ক্ষতি ban-এর কারণে না; ২০৩০ plan সময় দিচ্ছে। Ban নতুন ক্ষতি থামায়। ২৬/৬৬ merchant bank-এর Tk 3,565 cr আটকে (TBS ২০২৪)।</div>
+    <div class="a4q"><b>সফলতা কীভাবে মাপবেন (KPI)?</b> ① ২০২৭-এর পর নতুন negative-equity account শূন্য ② institution turnover ২০% থেকে বাড়ে ③ mutual fund/ETF-এ retail বাড়ে ④ ধসে volatility কম।</div>
+    <div class="a4q"><b>Investor-এর স্বাধীনতা?</b> নিজের টাকায় স্বাধীন। BSEC আগেই সীমা টানে (Tk 3 lakh, G/N/Z-এ margin নেই)। ক্ষতি broker/bank-এ ছড়ায় → পুরো ব্যক্তিগত পছন্দ না।</div>
+    <div class="a4box2"><b>না জানলে:</b> "We would need to verify the exact figure, but the principle is…" · <b>মেনে নিন:</b> "That is a fair point. Even so…" · <b>সঙ্গী আটকালে:</b> "If I may add…" · সবসময় <b>"we at BSEC"</b></div>
+
+    <div class="a4flow"><b>FLOW SHEET</b>: Centauri-র opening-এর সময় লিখুন (ওদের দাবি এক লাইনে → কোন জবাব; Speaker 2-কে দিন)
+      <table><tr><th style="width:44%">ওদের দাবি</th><th style="width:28%">ওদের প্রমাণ</th><th>আমাদের জবাব #</th></tr>
+      <tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+      <div class="a4mini">জবাব #: ১ নতুন rules · ২ forced selling · ৩ liquidity · ৪ ব্যবসা/চাকরি · ৫ স্বাধীনতা · ৬ manipulation · ৭ Chairman · ৮ অন্য দেশ · ৯ বৈষম্য · ১০ লুকানো ধার</div>
+    </div>
+  </div>
+
+  <!-- ===== SPEAKER 2 FRONT ===== -->
+  <div class="a4">
+    <div class="a4h"><div><b>SPEAKER 2</b> · BSEC (Proposition) · Motion 11 </div><span>সামনে · Opening ০:০০–৩:২৫ · Rebuttal পেছনে</span></div>
+    <div class="a4k">মূল লাইন: <b>"A ratio can be relaxed under pressure; a clear line cannot."</b></div>
+
+    <div class="a4p"><span class="t">১ · ARG 3: THE FORBEARANCE TRAP ⭐</span><i>০:০০–১:২০</i>
+      <p>"Thank you." প্রতিপক্ষ বলবেন: ban না, নিয়ম কড়া করুন। <b>"Bangladesh has tried."</b></p>
+      <p>① ২০১০: নিয়মে <b>১৫০%</b>, তদারকির অভাবে বাস্তবে <b>২০০–৪০০%</b> (TBS)</p>
+      <p>② ধসের পর বিক্ষোভের চাপে regulator বলে forced sale না → negative equity কমেনি, বেড়েছে</p>
+      <p>③ Negative equity-র deadline <b>অন্তত ৬ বার</b> বাড়ানো (FE)</p>
+      <p><b>কেন কড়া নিয়ম যথেষ্ট না:</b> margin নিরাপদ শুধু যদি ধসে হাজারো ছোট investor-এর share বেচা হয়, আর ঠিক তখনই চাপ সবচেয়ে বেশি। <b>"Stricter rules leave that decision with the regulator; a ban removes the decision."</b></p>
+      <p><b>Proportional:</b> institution + professional-দের margin খোলা; তাঁদের forced sale রাস্তায় বিক্ষোভ ডাকে না।</p>
+      <p><b>"A ratio can be relaxed under pressure; a clear line cannot."</b></p></div>
+
+    <div class="a4p"><span class="t">২ · ARG 4: SUSTAINABLE LIQUIDITY</span><i>১:২০–২:০৫</i>
+      <p><b>"We do not want less liquidity; we want sustainable liquidity."</b></p>
+      <p>Margin ভালো সময়ে কেনার ক্ষমতা বাড়ায়; চাপে forced sale বিক্রির চাপ বাড়ায়।</p>
+      <p>BSEC <b>২০২২</b>: turnover <b>৮০%</b> retail / <b>২০%</b> institution; India NSE institution <b>৫৫%</b>।</p>
+      <p>Chairman: <b>"fundamental weakness… dominated by retail investors"</b> (TBS, জুলাই ২০২৬)</p>
+      <p>→ Pension fund, mutual fund, ETF; ছোট সঞ্চয়কারী থাকবেন, ধার ছাড়া। স্থির বাজার → <b>capital</b> + foreign investment → বৈদেশিক <b>currency</b>।</p></div>
+
+    <div class="a4p"><span class="t">৩ · IMPLEMENTATION</span><i>২:০৫–৩:০০</i>
+      <p><b>আইন:</b> BSEC ২০২৫-এ Margin Rules জারি, ২০২৬-এ সংশোধন করেছে → একই পথ: draft → public comment → Commission → gazette।</p>
+      <p><b>Phase-out:</b> এপ্রিল ২০২৭-এর loan = সর্বোচ্চ। তার <b>৭৫% → ৫০% → ২৫% → ২০৩০-এ শূন্য</b>। নতুন loan/rollover নেই। Investor-এর পছন্দ: টাকা জমা, dividend, বা ধীরে বিক্রি → একসাথে বিক্রির চাপ নেই।</p>
+      <p><b>Bangladesh Bank circular:</b> bank-এর টাকা শুধু institution/professional margin-এ, retail-এ না; দুই regulator-কে quarterly report।</p>
+      <p><i>(সময় কম হলে বাদ:)</i> ২০৩০ = BSEC-এর বিদ্যমান ২৫%/বছর provisioning timeline।</p></div>
+
+    <div class="a4p"><span class="t">৪ · CLOSING</span><i>৩:০০–৩:২৫</i>
+      <p>এই প্রস্তাব <b>credit</b> নিরাপদ রাখে, আস্থা ফিরিয়ে টেকসই <b>capitalization</b> গড়ে, স্থির বাজারে বিদেশি investment টেনে বৈদেশিক <b>currency</b> আনে।</p>
+      <p><b>"Negative equity is the cost of not banning. BSEC's 2030 plan cleans up the past; this ban makes sure there is no next one. We are proud to propose."</b></p></div>
+    <div class="a4f">⏱ Speaker 1 বলার সময় ঘড়ি দেখুন: <b>৩:০০-এ এক আঙুল</b>। Centauri-র opening-এ শুধু শুনুন আর ভাবুন; নোট নেবেন Speaker 1।</div>
+  </div>
+
+  <!-- ===== SPEAKER 2 BACK ===== -->
+  <div class="a4">
+    <div class="a4h"><div><b>SPEAKER 2</b> · পেছনে · REBUTTAL (৩:০০) + Q&amp;A </div><span>ওরা বলেছে → কিন্তু (প্রমাণ) → তাই আমরা জিতি</span></div>
+    <div class="a4box2"><b>Rebuttal সময়:</b> ০:০০ signpost <i>"Our opponents made three claims. Let me take them in turn."</i> · ০:১৫ / ১:০০ / ১:৪৫ তিনটা জবাব (প্রতিটা ~৪৫ সেকেন্ড) · <b>২:৩০ weighing</b> · নতুন argument না · ওরা যা বলেনি তার জবাব না · শান্ত সুর: "a fair concern, but…"</div>
+
+    <div class="a4r"><b>১ "নতুন rules-কে সময় দিন"</b> → ভালো দিকে গেছে, কিন্তু ধসে forced sale-এর সিদ্ধান্ত এখনো চাপে থাকা regulator-এর হাতে। ১৫০% → ২০০–৪০০%; ৬+ বার deadline। আর ২০২৬-এ সীমা Tk 5 lakh → Tk 3 lakh: <b>আরও ছোট investor margin-এ</b>।</div>
+    <div class="a4r"><b>২ "Ban দিলে বাজার ধসবে"</b> → কাউকে একসাথে বেচতে বলছি না: freeze + বছরে ২৫%, investor-এর পছন্দে। <b>BMBA নিজেই ২০২৪-এ বলেছে negative-equity বিক্রির চাপ বাজার সইতে পারে না</b> → retail margin নিজেই ঝুলে থাকা বিক্রির চাপ; আমরা চার বছরে নামাচ্ছি।</div>
+    <div class="a4r"><b>৩ "Liquidity কমবে"</b> → নিজের টাকায় trading চালু; institution/QPI margin চালু। Margin চাপে বিক্রি বাড়ায়। ৮০/২০ বনাম India ৫৫% → ঘাটতি institution দিয়ে পূরণ। <i>"Liquidity that stays in a falling market."</i></div>
+    <div class="a4r"><b>৪ "ব্যবসা/চাকরি"</b> → institution/QPI margin + issue mgmt, underwriting, portfolio mgmt থাকছে। ২৬/৬৬ merchant bank-এর Tk 3,565 cr আটকে → retail margin এখন লোকসানের ব্যবসা; <b>ban lender-কেও রক্ষা করে</b>।</div>
+    <div class="a4r"><b>৫ "স্বাধীনতা"</b> → নিজের টাকায় স্বাধীন; BSEC আগেই সীমা টানে; ক্ষতি অন্যের ঘাড়ে যায়। <b>৬ "সমস্যা manipulation"</b> → মানি, কিন্তু margin তা বড় করে; A/B only-তেও চারজনে একজন negative equity।</div>
+    <div class="a4r"><b>৭ "Chairman loose করছেন"</b> → তাঁর কথা: "fundamental weakness… dominated by retail investors"। ২০২৬ revision share-এর মান কড়া করেছে; আমরা এক ধাপ: <b>কোন share থেকে, কে ধার নেবে</b>।</div>
+    <div class="a4r"><b>৮ "কোনো দেশ ban করেনি"</b> → সৎভাবে মানুন। কিন্তু অনেকে যোগ্যতার শর্ত দেয় (China: সম্পদের ন্যূনতম সীমা) ≈ QPI। মাপকাঠি আমাদের ইতিহাস: forced sale বন্ধ, ৬+ বার deadline। <i>US $25k সীমা তুলেছে? → "Deep institutional markets that enforce margin calls; context decides the tool."</i></div>
+    <div class="a4r"><b>৯ "বৈষম্য"</b> → "Protection is proportional to vulnerability." <b>১০ "লুকানো ধার"</b> → retail share pledge নিষেধ (CDBL-এ নিবন্ধিত); BB circular; personal loan-এ share জামানত নেই → forced sale নেই → <b>spiral নেই</b>।</div>
+
+    <div class="a4k" style="margin-top:2mm"><b>WEIGHING (২:৩০–৩:০০):</b> <i>"Even if turnover falls for a while, even if some merchant banks earn less, ask what the other side offers: the same rules that have bent in every crash since 2010, with one in four margin accounts already underwater. We offer a phased, predictable line, built on BSEC's own 2030 roadmap. Negative equity is the cost of not banning. We urge you to propose."</i></div>
+
+    <div class="a4q"><b>Q&amp;A (আমার প্রশ্ন):</b> <b>Development?</b> টেকসই বাজার; BO account এক দশকে প্রায় অর্ধেক (CDBL); institution আনা। · <b>নজরদারি?</b> quarterly report + CDBL pledge record + BB; licence-এ penalty। · <b>ধসে সময় বাড়াবেন?</b> <b>না</b>, schedule rules-এ লেখা; বাড়ালে আমাদের যুক্তিই ভাঙে। · <b>২৫% না পারলে?</b> ৩ মাস আগে নোটিশ, তারপর শেষ quarter জুড়ে অল্প অল্প বিক্রি। · <b>Ratio ১:০.৫ কেন না?</b> সিদ্ধান্ত থেকে যায়; ratio বদলানো যায়। · <b>BB-র এখতিয়ার?</b> Margin Rules BSEC-এর; bank দিক BB circular; BB আগেই exposure capital-এর ২৫%-এ সীমিত রাখে। · <b>Currency?</b> যোগ ছোট, বাড়িয়ে বলব না: স্থির বাজার → foreign portfolio investment → ডলার।</div>
+  </div>
+  </div><!-- /a4scroll -->
+
+  <!-- 7.3 -->
+  <h3><span class="n">৩</span>Mock আর বাকি সময়ের পরিকল্পনা</h3>
+  <div class="box trap"><span class="lbl">🚨 সময়ের বাস্তবতা</span>
+  এই অংশ লেখার সময় রাত ৩:৩৫। ৬টায় বের হবেন, ৯টায় round। <b>ঘুম সবচেয়ে বড় প্রস্তুতি।</b> ক্লান্ত মাথায় rebuttal আর Q&amp;A সবচেয়ে বেশি খারাপ হয়। তাই নিচের পরিকল্পনা ছোট রাখা হয়েছে।</div>
+  <div class="scroll"><table>
+    <tr><th>কখন</th><th>কী করবেন</th><th>সময়</th></tr>
+    <tr><td><b>এখনই</b></td><td>PDF print করুন (বা হাতে লেখা শুরু করুন)। ব্যাগে: শিট, ২টা কলম, ঘড়ি (phone না)।</td><td>১০ মিনিট</td></tr>
+    <tr><td><b>ঘুমের আগে</b> (ঐচ্ছিক)</td><td>শুধু hook আর দুই closing লাইন একবার জোরে বলুন: "one in four" · "a clear line cannot" · "the cost of not banning"।</td><td>৫ মিনিট</td></tr>
+    <tr><td><b>ঘুম</b></td><td>যতটা পারেন। Alarm ৫:১৫।</td><td></td></tr>
+    <tr><td><b>৫:১৫–৫:৪০</b></td><td><b>Mock 1, opening ঘড়ি ধরে:</b> Speaker 1 → handoff → Speaker 2। মোট ৭:০০-এর নিচে? Speaker 2 বেশি হলে "২০৩০ কেন" লাইন বাদ।</td><td>১০ মিনিট</td></tr>
+    <tr><td></td><td><b>Mock 2, rebuttal:</b> Speaker 1 BMBA সেজে ১ মিনিটে ৩টা দাবি বলবেন (যেমন: নতুন rules, liquidity, কোনো দেশ ban করেনি)। Speaker 2 ৩:০০-এ rebuttal, শেষে weighing।</td><td>৫ মিনিট</td></tr>
+    <tr><td></td><td><b>Mock 3, Q&amp;A:</b> একে অপরকে Step 6-এর প্রশ্ন থেকে এলোমেলো ৫টা জিজ্ঞেস করুন, প্রতিটা ৩০ সেকেন্ডে।</td><td>৫ মিনিট</td></tr>
+    <tr><td><b>যাওয়ার পথে</b></td><td>নিজের শিটের সামনের পিঠ একবার চোখ বুলান। ৫টা সংখ্যা মুখে বলুন। আর কিছু নতুন পড়বেন না।</td><td></td></tr>
+    <tr><td><b>Round-এর আগে</b></td><td>Organiser-কে জিজ্ঞেস করুন শিটের দুই পিঠ চলবে কি না। দুজনে ঠিক করে নিন সময়ের ইশারা (৩:০০-এ এক আঙুল)।</td><td></td></tr>
+  </table></div>
+
+  <h3><span class="n">৪</span>শেষ checklist</h3>
+  <ul>
+    <li>☐ দুটো A4 শিট (print বা হাতে লেখা), নাম/ভূমিকা উপরে</li>
+    <li>☐ ২টা কলম, হাতঘড়ি (phone/laptop round-এ নিষেধ)</li>
+    <li>☐ Speaker 1 জানেন: hook, framing, Arg 1–2, handoff, flow sheet-এ নোট</li>
+    <li>☐ Speaker 2 জানেন: Arg 3–4, implementation, closing, <b>rebuttal</b></li>
+    <li>☐ দুজনেই জানেন: ৫টা সংখ্যা + source, Q&amp;A-তে কে কোন প্রশ্ন নেবেন</li>
+    <li>☐ Role: সবসময় "we at BSEC", শান্ত সুর, কাউকে থামিয়ে কথা না</li>
+  </ul>
 </section>
 
-<footer>শেষ আপডেট: ১১ ডিসেম্বর ২০২৬, Step 1–5 শেষ</footer>
+<footer>শেষ আপডেট: ১১ ডিসেম্বর ২০২৬, সব ৭টা Step শেষ</footer>
 </div>
 
 <script>

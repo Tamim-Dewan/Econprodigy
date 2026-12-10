@@ -89,33 +89,37 @@
 
 বিস্তারিত: [Semifinal_Prep.html](Semifinal_Prep.html) (Step 5 অংশ)। Step 4-এর script এই যাচাই অনুযায়ী নতুন করে লেখা।
 
-## Step 6: Opposition, rebuttal আর Q&A
-BMBA-র সম্ভাব্য argument → আমাদের উত্তর:
-- [ ] "Ban নয়, ভালো regulation" → ______________________
-- [ ] "Ban করলে forced selling-এ বাজার ধসে পড়বে" → ______________________
-- [ ] "Liquidity আর turnover কমে যাবে" → ______________________
-- [ ] "Merchant bank-এর ব্যবসা আর চাকরি ঝুঁকিতে" → ______________________
-- [ ] "Investor-এর বেছে নেওয়ার স্বাধীনতা" → ______________________
-- [ ] "সমস্যা margin না, বাজারের manipulation আর দুর্বল কোম্পানি" → ______________________
+## Step 6: Opposition, rebuttal আর Q&A ✅
+BMBA-র সম্ভাব্য argument → আমাদের উত্তর (পুরো ১০টা HTML-এ):
+- [x] "Ban নয়, ভালো regulation" → নতুন rules-ও ধসের সময় forced sale-এর সিদ্ধান্ত regulator-এর হাতে রাখে; ban সিদ্ধান্তটাই সরায় (Arg 3)
+- [x] "Ban করলে forced selling-এ বাজার ধসে পড়বে" → freeze + বছরে ২৫%, investor-এর পছন্দে; BMBA নিজেই ২০২৪-এ বলেছে negative-equity বিক্রির চাপ বাজার সইতে পারে না
+- [x] "Liquidity আর turnover কমে যাবে" → sustainable liquidity; institution/QPI margin চালু; ৮০/২০ বনাম India ৫৫%
+- [x] "Merchant bank-এর ব্যবসা আর চাকরি ঝুঁকিতে" → বাকি ব্যবসা থাকছে; ২৬/৬৬ merchant bank-এর Tk 3,565 cr আটকে, retail margin এখন লোকসানের ব্যবসা
+- [x] "Investor-এর বেছে নেওয়ার স্বাধীনতা" → নিজের টাকায় স্বাধীন; BSEC আগেই সীমা টানে; ক্ষতি অন্যদের ঘাড়ে যায়
+- [x] "সমস্যা margin না, বাজারের manipulation আর দুর্বল কোম্পানি" → margin সেগুলোকে বড় করে; A/B only-তেও চারজনে একজন negative equity
+- [x] বাড়তি: Chairman, "কোনো দেশ ban করেনি", বৈষম্য, লুকানো ধার
 
-Judge-দের কঠিন প্রশ্ন (প্রতিটির ৩০ সেকেন্ডের উত্তর):
-- [ ] "BSEC তো বাজারের উন্নয়নেরও দায়িত্বে, ban দিলে সেটা কীভাবে হবে?"
-- [ ] "চালু margin loan আর negative equity-র কী হবে?"
-- [ ] "এটা কীভাবে কার্যকর করবেন, নজরদারি কে করবে?"
-- [ ] "অন্য কোনো দেশ কি এটা করেছে?"
-- [ ] "Retail-কে কীভাবে সংজ্ঞায়িত করবেন? লোকজন institution সেজে ফাঁক গলে বেরোবে না?"
+Judge-দের কঠিন প্রশ্ন: ১৪টা প্রশ্নের ৩০ সেকেন্ডের উত্তর, Speaker 1/2 ভাগ করা (HTML ৬.৪)
+- [x] Development, চালু loan/negative equity, নজরদারি, অন্য দেশ, retail-এর সংজ্ঞা ও ফাঁক, Tk 1 crore, ধসের সময়, ২৫% না পারলে, ratio কেন না, Bangladesh Bank-এর এখতিয়ার, KPI, Currency, ছোট investor, BMBA-র ক্ষতি
 
 Rebuttal কৌশল (৩ মিনিট):
-- [ ] ওদের ২–৩টা মূল পয়েন্ট বাছাই → প্রতিটি ~৪৫ সেকেন্ড
-- [ ] শেষ ৩০ সেকেন্ড: আমাদের মূল বার্তা আবার বলা
+- [x] Flow sheet: যে rebuttal দেবেন না তিনি নোট নেবেন
+- [x] ওদের ২–৩টা মূল পয়েন্ট বাছাই → প্রতিটি ~৪৫ সেকেন্ড ("ওরা বলেছে → কিন্তু → তাই")
+- [x] শেষ ৩০ সেকেন্ড: "Even if…" weighing + "Negative equity is the cost of not banning"
+- [ ] Rebuttal কে দেবেন, team-এর ঠিক করা বাকি (পরামর্শ: Speaker 2)
 
-## Step 7: A4 শিট আর mock
-- [ ] বক্তা A-র A4 শিট (নিজের অংশ, ৪–৫টা সংখ্যা সূত্রসহ, rebuttal-এর মূল লাইন)
-- [ ] বক্তা B-র A4 শিট
+নোট: [Semifinal_Prep.html](Semifinal_Prep.html) (Step 6 অংশ)
+
+## Step 7: A4 শিট আর mock ✅ (শিট তৈরি; mock আপনাদের করা বাকি)
+- [x] Speaker 1-এর A4 শিট (সামনে: opening + ৫টা সংখ্যা; পেছনে: Q&A + flow sheet)
+- [x] Speaker 2-এর A4 শিট (সামনে: opening; পেছনে: rebuttal + Q&A)
+- [x] Print-এর PDF: [A4_Notes_Print.pdf](A4_Notes_Print.pdf) (৪ পাতা, duplex, 100% scale)
+- [x] Rebuttal: Speaker 2 (team-এর সিদ্ধান্ত)
 - [ ] Opening ঘড়ি ধরে: মোট ৭:০০, handover মসৃণ
-- [ ] Rebuttal ঘড়ি ধরে: ৩:০০
-- [ ] একজন BMBA সেজে প্রশ্ন করবে, অন্যজন উত্তর দেবে (Q&A অনুশীলন)
+- [ ] Rebuttal ঘড়ি ধরে: ৩:০০ (Speaker 1 BMBA সেজে ৩টা দাবি বলবেন)
+- [ ] Q&A অনুশীলন: Step 6-এর প্রশ্ন থেকে এলোমেলো ৫টা
 - [ ] সকালে: একবার পুরোটা জোরে বলা
+- [ ] Organiser-কে জিজ্ঞেস: শিটের দুই পিঠ চলবে কি না
 
 ---
 
