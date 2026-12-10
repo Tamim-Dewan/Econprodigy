@@ -1,0 +1,41 @@
+% refs.tex -- references in the deck's format: Title (clickable) · Author. (Year, Month Day).
+% \refdata{key}{in-text author}{list author, with its own final full stop}{year}{, Month Day}{title}{url}   (year carries a, b, c where an author has several in one year)
+% Cite in main.tex with \pc{key} = (Author, Year), \tc{key} = Author (Year), \cc{key} = Author, Year. List order is set in main.tex.
+\definecolor{linkblue}{HTML}{103BB3}\definecolor{refgrey}{HTML}{5A5F7A}
+\newcommand{\refdata}[7]{\expandafter\gdef\csname rd@#1@ia\endcsname{#2}\expandafter\gdef\csname rd@#1@la\endcsname{#3}%
+  \expandafter\gdef\csname rd@#1@y\endcsname{#4}\expandafter\gdef\csname rd@#1@d\endcsname{#5}\expandafter\gdef\csname rd@#1@t\endcsname{#6}%
+  \ifx\relax#7\relax\expandafter\let\csname rd@#1@u\endcsname\relax\else\expandafter\gdef\csname rd@#1@u\endcsname{#7}\fi}
+\newcommand{\cc}[1]{\csname rd@#1@ia\endcsname, \csname rd@#1@y\endcsname}
+\newcommand{\pc}[1]{(\cc{#1})}
+\newcommand{\tc}[1]{\csname rd@#1@ia\endcsname{} (\csname rd@#1@y\endcsname)}
+\newcommand{\refgroup}[1]{\par\medskip\noindent{\bfseries\itshape #1}\par\nopagebreak}
+\newcommand{\refline}[1]{\par\noindent\hangindent=1.27cm\hangafter=1\raggedright
+  \expandafter\ifx\csname rd@#1@u\endcsname\relax\csname rd@#1@t\endcsname\else
+  \expandafter\href\expandafter{\csname rd@#1@u\endcsname}{\textcolor{linkblue}{\csname rd@#1@t\endcsname}}\fi
+  {\color{refgrey}\ \textperiodcentered\ \csname rd@#1@la\endcsname\ (\csname rd@#1@y\endcsname\csname rd@#1@d\endcsname).}\par}
+
+\refdata{bbcoc}{Bangladesh Bank}{Bangladesh Bank.}{2026}{,~May}{The cost of cash study in Bangladesh: A comparative analysis of cash and digital payment (Policy Paper No.~2602)}{https://www.bb.org.bd/pub/research/policypaper/pp-2602.pdf}
+\refdata{brockmeyer}{Brockmeyer \& Sáenz Somarriba}{Brockmeyer, A., \& Sáenz Somarriba, M.}{2025}{}{Electronic payment technology and tax compliance: Evidence from Uruguay’s financial inclusion reform. American Economic Journal: Economic Policy, 17(1), 242–272}{https://ideas.repec.org/a/aea/aejpol/v17y2025i1p242-72.html}
+\refdata{case}{EconProdigy 8.0}{EconProdigy 8.0.}{2026}{}{Round 1 case: The first brief. Bangladesh and the cost of recovery: Tax, public spending and digital payments [Case booklet]}{}
+\refdata{bbwp2501}{Hasan et al.}{Hasan, M. R., Alam, M. K., \& Begum, M. N.}{2025}{,~December}{QR-based payment systems in Bangladesh: A comprehensive overview of developments and adoption barriers (Working Paper No.~2501)}{https://www.bb.org.bd/pub/research/workingpaper/wp2501.pdf}
+\refdata{imfcr2624}{International Monetary Fund}{International Monetary Fund.}{2026}{}{Bangladesh: 2025 Article IV consultation—Press release; staff report; and statement by the Executive Director for Bangladesh (IMF Country Report No.~26/24)}{https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf}
+\refdata{pesme}{Pesme}{Pesme, J.}{2025}{,~December~21}{Towards a stable and inclusive financial sector in Bangladesh. World Bank Blogs}{https://blogs.worldbank.org/en/endpovertyinsouthasia/towards-a-stable-and-inclusive-financial-sector-in-bangladesh}
+\refdata{wbdec10}{World Bank}{World Bank.}{2025}{,~December~10}{How can Bangladesh increase domestic revenues for development? World Bank Blogs}{https://blogs.worldbank.org/en/endpovertyinsouthasia/how-can-bangladesh-increase-domestic-revenues-for-development-}
+\refdata{tbsjan28}{The Business Standard}{The Business Standard.}{2025}{,~January~28}{Shop owners demand VAT exemption for up to Tk50 lakh in turnover}{https://www.tbsnews.net/node/1054656}
+\refdata{tbsapr10}{The Business Standard}{The Business Standard.}{2026a}{,~April~10}{Bank Resolution Bill passed in parliament amid opposition objections}{https://www.tbsnews.net/bangladesh/bank-resolution-bill-passed-parliament-amid-opposition-objections-1408141}
+\refdata{tbsapr30}{The Business Standard}{The Business Standard.}{2026b}{,~April~30}{Fresh move to split NBR; nine-member committee formed}{https://www.tbsnews.net/nbr/fresh-move-split-nbr-nine-member-committee-formed-1425471}
+\refdata{tbsjun11}{The Business Standard}{The Business Standard.}{2026c}{,~June~11}{Govt eyes Tk1,12,000cr bank borrowing to bridge budget gap}{https://www.tbsnews.net/economy/budget/govt-eyes-tk112000cr-bank-borrowing-bridge-budget-gap-1460166}
+\refdata{tbsjul2}{The Business Standard}{The Business Standard.}{2026d}{,~July~2}{June exports rebound, but FY26 earnings edge down to \$48b}{https://www.tbsnews.net/economy/exports-slip-058-48b-fy26-despite-june-rebound-1478001}
+\refdata{tbsaug10}{The Business Standard}{The Business Standard.}{2026e}{,~August~10}{BB waives Bangla QR charges to boost digital payments}{https://www.tbsnews.net/economy/banking/bb-waives-bangla-qr-charges-boost-digital-payments-1511536}
+\refdata{tbssep10}{The Business Standard}{The Business Standard.}{2026f}{,~September~10}{How the abuse of Bangla QR threatens Bangladesh’s MFS ecosystem}{https://www.tbsnews.net/bangladesh/how-abuse-bangla-qr-threatens-countrys-mfs-ecosystem-1538591}
+\refdata{tbsoct20}{The Business Standard}{The Business Standard.}{2026g}{,~October~20}{Bangladesh targets uniform 15\% VAT by 2030 to meet IMF condition}{https://www.tbsnews.net/bangladesh/bangladesh-targets-uniform-15-vat-2030-meet-imf-condition-1577966}
+\refdata{dsmay8}{The Daily Star}{The Daily Star.}{2025}{,~May~8}{Parliament to take full control of tax exemptions from FY26}{https://www.thedailystar.net/business/news/parliament-take-full-control-tax-exemptions-fy26-3890321}
+\refdata{dsapr3}{The Daily Star}{The Daily Star.}{2026a}{,~April~3}{Banks, MFS providers must adopt Bangla QR by June or face penalties}{https://www.thedailystar.net/business/economy/news/banks-mfs-providers-must-adopt-bangla-qr-june-or-face-penalties-4142196}
+\refdata{dsapr9}{The Daily Star}{The Daily Star.}{2026b}{,~April~9}{Bangladesh’s direct tax spending fell 8\% in FY23}{https://www.thedailystar.net/business/news/bangladesh-direct-tax-spend-falls-8-fy23-4147746}
+\refdata{dsjun10}{The Daily Star}{The Daily Star.}{2026c}{,~June~10}{Bangladesh’s revenue-to-GDP ratio just above Sudan, Yemen}{https://www.thedailystar.net/business/economy/news/bangladeshs-revenue-gdp-ratio-just-above-sudan-yemen-4194791}
+\refdata{dsjun12}{The Daily Star}{The Daily Star.}{2026d}{,~June~12}{Tuku signals review of capacity charges for private power producers}{https://www.thedailystar.net/business/news/tuku-signals-review-capacity-charges-private-power-producers-4197176}
+\refdata{dssep1}{The Daily Star}{The Daily Star.}{2026e}{,~September~1}{Govt’s bank borrowing exceeds FY26 target by over Tk 47,500cr}{https://www.thedailystar.net/business/economy/news/govts-bank-borrowing-exceeds-fy26-target-over-tk-47500cr-4261546}
+\refdata{dsdec5}{The Daily Star}{The Daily Star.}{2026f}{,~December~5}{Bangla QR gains little ground as cash remains king}{https://www.thedailystar.net/business/news/bangla-qr-gains-little-ground-cash-remains-king-4352876}
+\refdata{fejun28}{The Financial Express}{The Financial Express.}{2026a}{,~June~28}{Govt to drop package VAT plan for minnows}{https://thefinancialexpress.com.bd/economy/govt-to-drop-package-vat-plan-for-minnows}
+\refdata{fejul27}{The Financial Express}{The Financial Express.}{2026b}{,~July~27}{BRAC Bank launches nano loans of up to Tk 50,000 for bKash merchants}{https://thefinancialexpress.com.bd/trade/brac-bank-launches-nano-loans-of-up-to-tk-50000-for-bkash-merchants}
+\refdata{fesep15}{The Financial Express}{The Financial Express.}{2026c}{,~September~15}{Bangla QR misuse raises concerns over MFS sustainability}{https://thefinancialexpress.com.bd/trade/bangla-qr-misuse-raises-concerns-over-mfs-sustainability}

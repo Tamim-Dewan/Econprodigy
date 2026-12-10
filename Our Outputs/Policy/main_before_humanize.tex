@@ -1,0 +1,204 @@
+% ============================================================================
+%  EconProdigy 8.0 - Round 1 - Policy brief                TEMPLATE, no final prose
+%  Team TTA.  Compile with XeLaTeX or LuaLaTeX, never pdfLaTeX:
+%      latexmk -xelatex main.tex          (Overleaf: Menu > Compiler > XeLaTeX)
+%  Font chain: ./fonts/times.ttf (+ timesbd, timesi, timesbi)  ->  installed
+%  "Times New Roman"  ->  TeX Gyre Termes  ->  Liberation Serif (same metrics).
+%  Red [ ... ] = placeholder for YOUR sentences. Set \finaltrue below for the
+%  submission build: any placeholder left in then stops the compile.
+% ============================================================================
+\documentclass[11pt,a4paper]{article}
+
+\newif\iffinal
+\finaltrue                        % \finaltrue = any leftover placeholder stops the build
+
+\usepackage[a4paper,margin=2.54cm]{geometry}
+\usepackage{fontspec}
+\IfFileExists{./fonts/times.ttf}{%
+  \setmainfont{times.ttf}[Path=./fonts/,BoldFont=timesbd.ttf,
+    ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]}{%
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{%
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{%
+\setmainfont{Liberation Serif}}}}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage[nobottomtitles*]{titlesec}
+\renewcommand{\bottomtitlespace}{.12\textheight}
+\usepackage{caption}
+\usepackage{booktabs,array,float}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\pgfkeys{/pgf/number format/assume math mode=true}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[hidelinks,pdftitle={Policy brief, Team\textunderscore TTA, EconProdigy 8.0 Round 1},pdfauthor={Team\textunderscore TTA}]{hyperref}
+\input{refs}
+
+% ---- look: 11 pt body, Word-equivalent 1.5 spacing, justified ---------------
+\setstretch{1.395}   % Word's "1.5 lines" for Times New Roman 11 pt = about 19 pt pitch
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
+\emergencystretch=2em
+\clubpenalty=10000 \widowpenalty=10000
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{muted}{HTML}{A6ABB0}
+
+% headings: one consistent hierarchy, all far below the 40 pt limit
+\titleformat{\section}{\normalfont\bfseries\fontsize{13}{16}\selectfont}{\thesection.}{0.5em}{}
+\titleformat{name=\section,numberless}{\normalfont\bfseries\fontsize{13}{16}\selectfont}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\bfseries\itshape\fontsize{11}{14}\selectfont}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt}{0pt}
+\titlespacing*{\subsection}{0pt}{4pt}{0pt}
+
+% captions: APA look (bold label, italic title, above the float)
+\captionsetup{font={small,stretch=1.0},labelfont=bf,textfont=it,labelsep=newline,
+  singlelinecheck=false,justification=raggedright,position=top,skip=3pt}
+
+% placeholders
+\newcommand{\todo}[1]{\iffinal\PackageError{brief}{Placeholder left in the final build: #1}{Replace or delete it.}\else{\color{red}[#1]}\fi}
+
+\begin{document}
+\raggedbottom
+
+%--------------------------------------------------------------- title block ---
+% (the title block and the reference list are not counted in the 1,200 words)
+\begin{center}
+  {\bfseries\fontsize{16}{20}\selectfont Close Three Holes: Lifting Bangladesh’s Revenue from 6.8\% to 8\% of GDP and Making Bangla QR Beat Cash\par}
+  \smallskip
+  Team\_TTA \,\textperiodcentered\, EconProdigy 8.0, Round 1 \,\textperiodcentered\, For the Ministry of Finance and Bangladesh Bank
+\end{center}
+
+%---------------------------------------------------------------- summary ------
+\section*{Summary}
+In FY25 the government spent Tk~31 of every Tk~100 it collected on interest, while tax brought in only 6.8\% of GDP \pc{case}. The money exists but leaks through three holes: given away, drained, never seen. R1 (Finance Ministry, NBR) closes exemption and collection gaps. R2 (Finance Ministry, Bangladesh Bank) plugs energy and bank drains and splits new revenue 50/30/20. R3 (Bangladesh Bank, NBR) makes Bangla QR beat cash. We estimate tax reaching about 8\% of GDP and bank borrowing falling Tk~41,700~crore a year.
+
+%---------------------------------------------------------------- 1 scenario ---
+\section{Scenario}
+Bangladesh collects far less than its peers: government revenue was 8.34\% of GDP in 2024, against 12.67\% in Pakistan, 13.68\% in Sri Lanka and 20.48\% in India \pc{dsjun10}; tax alone is 6.8\%. Cash is 35\% of formal retail payments, against 4\% in India \pc{bbwp2501}. The gap lands on banks: interest takes 31\% of revenue (19\% in FY18), banks fund 59\% of the deficit and private credit growth is a record-low 4.5\% \pc{case}.
+
+\begin{figure}[H]
+\caption{Government revenue as a share of GDP, 2024}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar shift=0pt, clip=false, bar width=9pt, width=0.80\linewidth, height=4.3cm,
+    xmin=0, xmax=22, xtick=\empty,
+  ytick={1,2,3,4}, yticklabels={Bangladesh,Pakistan,Sri Lanka,India}, y dir=reverse,
+  ymin=0.4, ymax=4.6, axis x line*=bottom, axis y line*=left,
+  tick align=outside, tick style={black}, ytick style={draw=none},
+  xlabel={}, font=\small,
+  nodes near coords={\pgfmathprintnumber[fixed,precision=2]{\pgfplotspointmeta}},
+  every node near coord/.append style={font=\small,anchor=west,fill=white,inner sep=1pt},
+]
+\addplot[fill=accent,draw=none] coordinates {(8.34,1)};
+\addplot[fill=muted,draw=none]  coordinates {(12.67,2) (13.68,3) (20.48,4)};
+\draw[dashed,gray] (axis cs:15,0.4) -- (axis cs:15,4.6);
+\node[anchor=south,font=\footnotesize,gray!60!black] at (axis cs:15,0.4) {15\% benchmark};
+\end{axis}
+\end{tikzpicture}
+\par\smallskip
+{\footnotesize\raggedright\textit{Note.} Benchmark: \tc{wbdec10}.\par}
+\end{figure}
+
+%------------------------------------------------------------ 2 problem tree ---
+\section{Problem tree}
+Three roots explain the 6.8\%. Exemptions cost Tk~1,07,132~crore in FY23, 2.39\% of GDP \pc{dsapr9}. Cash hides sales, costing Tk~93,300~crore of tax \pc{bbcoc}. Collection is weak and distrusted; shop owners allege bribes \pc{tbsjan28}. Reform stalls: the NBR split lapsed in April 2026 \pc{tbsapr30} and retail package VAT was dropped after protests \pc{fejun28}. Bangla QR stalled after its boom (daily value Tk~135 to 119~crore; \cc{dsdec5}): cash is the competitor, the cash-out loop the bottleneck.
+
+\begin{figure}[H]
+\caption{Problem trees: tax gap and Bangla QR}
+\centering
+\begin{tikzpicture}[
+  box/.style={draw,rounded corners=1pt,align=center,font=\footnotesize,inner sep=3pt,
+              minimum height=7.5mm,text width=3.0cm,fill=white},
+  hl/.style={box,draw=accent,thick,fill=accent!12},
+  core/.style={box,thick,fill=gray!14,text width=4.0cm},
+  soft/.style={box,dashed,text width=3.2cm},
+  arr/.style={-{Stealth[length=2mm]}},
+]
+% (a) tax gap
+\node[core] (tax) at (0,0) {Tax revenue:\\6.8\% of GDP};
+\node[soft] (stall) at (5.2,0) {Earlier reforms\\stalled by protests};
+\node[box] (ex)   at (-4.8,-1.9) {Exemptions};
+\node[hl]  (cash) at (0,-1.9)    {Cash economy};
+\node[box] (col)  at (4.8,-1.9)  {Weak, distrusted\\collection};
+\draw[arr] (ex.north) -- (tax.south west);
+\draw[arr] (cash.north) -- (tax.south);
+\draw[arr] (col.north) -- (tax.south east);
+\draw[arr,dashed] (stall.west) -- (tax.east);
+% (b) Bangla QR
+\node[core,draw=accent] (qr) at (0,-4.3) {Bangla QR stalls};
+\draw[arr,dashed,accent] (cash.south) -- (qr.north);
+\node[hl]  (c1) at (-5.7,-6.2) {Cash-out fee};
+\node[box] (c2) at (-1.9,-6.2) {Providers lose on rivals' QR};
+\node[box] (c3) at (1.9,-6.2)  {Tax fear};
+\node[hl]  (c4) at (5.7,-6.2)  {Cash is free};
+\foreach \n in {c1,c2,c3,c4}{\draw[arr] (\n.north) -- (qr.south);}
+\end{tikzpicture}
+\end{figure}
+
+%------------------------------------------------------- 3 policy solution ----
+\section{Policy solution}
+\subsection{R1: Sunset, simplify, systemise}
+Exemptions persist because nobody has to defend them. Parliament alone may grant them from FY26, for five years at most \pc{dsmay8}; we add expiry dates to existing company tax holidays, step export breaks down to 2029 and move non-essentials to the 15\% VAT rate already targeted for 2030 \pc{tbsoct20}. Rice, lentils, edible oil and medicine stay exempt. E-filing, electronic VAT devices and risk-based audits widen collection. We estimate 1.2\% of GDP, assuming we recover one third of corporate and half of non-food VAT exemptions; the \tc{imfcr2624} sees over 2\%. VAT at 18\% instead would tax the same narrow base, hit poor households and push shops towards cash. Tax-holiday firms, exporters and buyers of non-essentials pay.
+
+\subsection{R2: Protect, change or defer}
+Interest (Tk~1,34,400~crore in FY25) must be paid, so we shrink its cause: bank borrowing. Development spending already fell 27\% in FY25; we protect near-complete projects and domestic gas and defer new large ones. Energy changes: power contracts renew only on “no electricity, no payment” terms, BERC sets a three-year tariff path protecting the lifeline tariff, and the monthly fuel formula runs; capacity charges are put at Tk~48,261~crore in FY26 \pc{dsjun12}. Banks are recapitalised in tranches, owners losing first, the government last and small savers protected, under the bank resolution law passed in April 2026 \pc{tbsapr10}; the World Bank puts the need at 10\% of GDP or more \pc{pesme}. Poor households get wallet cash support.
+
+\subsection{R3: Make Bangla QR beat cash}
+Upay says it loses Tk~5--8 per Tk~1,000 when its customer pays at a rival’s QR \pc{fesep15}, against a 0.20\% one-year incentive \pc{tbsaug10}. We pay a declining incentive for three years, on genuine small payments only; payments up to Tk~2,000 reach shops in full; providers blocking rivals’ QR face fines up to Tk~30 lakh \pc{dsapr3}. Disguised cash-out inflated the boom: about Tk~9,815 of a Tk~10,000 QR payment came back as cash \pc{tbssep10}. Shop payments therefore get cash-out’s Tk~30,000 daily limit and flags for repeated large payments. Digital sales pay 3\% turnover tax, not 4\%, for three years, with no look-back. Uruguay’s VAT cut on card payments raised card use about 50\% without hurting compliance \pc{brockmeyer}; ours is seller-side. QR sales histories back merchant loans up to Tk~50,000 \pc{fejul27}. Literacy drives are unproven, so we pilot one via mobile-money agents.
+
+%----------------------------------------------------------- 4 feasibility ----
+\section{Feasibility}
+Year 1 starts with steps already in policy: the Finance Division and NBR put sunsets and the VAT schedule into the Finance Act; Bangladesh Bank issues QR rules and the incentive and orders independent loss checks at weak banks. Year 2 adds a mid-year revenue check, the digital turnover rate and the first garment step-down; year 3 reaches full yield. QR incentives precede any tax use of QR data.
+
+Tax-holiday firms, bank owners and idle-plant owners will resist, as the stalled NBR split and dropped package VAT showed.
+
+Garments earn USD~38.7bn of USD~48bn in exports \pc{tbsjul2}, so breaks end in yearly steps. Borrowing less frees credit, as public-sector credit grew 30\% and private 4.47\% \pc{dssep1}, but slows demand. QR data could frighten shops; no look-back limits that.
+
+We would change course if revenue is over 10\% short at mid-year (add a luxury VAT), garment orders fall after a step-down (pause), genuine small QR payments stay flat for 12 months (redesign the incentive), or reserves fall below three months of imports or the taka drops 5\% in a quarter (deficit may slip 0.5\% of GDP for two years).
+
+%------------------------------------------------------ 5 cost and financing ---
+\section{Cost and financing}
+R1 raises about 1.2\% of GDP, roughly Tk~83,400~crore a year by year 3: 0.55\% from sunsets, 0.5\% from VAT simplification, 0.1--0.15\% from collection. All yields are our estimates. New revenue splits 50/30/20: Tk~41,700~crore cuts bank borrowing (37\% of the FY27 target of Tk~1,12,000~crore; \cc{tbsjun11}), Tk~25,000~crore funds priority investment and Tk~16,700~crore household cash support. Interest saved adds Tk~3,400--3,900~crore a year; energy reform saves a further Tk~17,100~crore. If only half the yield arrives, the borrowing cut is Tk~20,850~crore, 19\% of the target.
+
+Bank recapitalisation is staged: Tk~20,000~crore is committed against a need of at least 10\% of GDP, so owners pay first and bonds come in tranches. The QR incentive costs at most Tk~300~crore a year, a named Finance Division budget line funded from the 30\% investment share; providers carry other running costs, and shops pay nothing up to Tk~2,000.
+
+\medskip
+\noindent Success looks like tax at 8\% of GDP, bank borrowing near Tk~70,000~crore and genuine small QR payments rising.
+
+\noindent\textit{AI use.} Claude (Anthropic) helped find and check sources, drafted this text from the team’s notes and decisions, and typeset the brief. The team chose the recommendation and is responsible for every claim.
+
+%------------------------------------------------------------- references -----
+\section*{References}
+\refgroup{Official and research}
+\refline{bbcoc}
+\refline{brockmeyer}
+\refline{case}
+\refline{bbwp2501}
+\refline{imfcr2624}
+\refline{pesme}
+\refline{wbdec10}
+\refgroup{News: The Business Standard}
+\refline{tbsjan28}
+\refline{tbsapr10}
+\refline{tbsapr30}
+\refline{tbsjun11}
+\refline{tbsjul2}
+\refline{tbsaug10}
+\refline{tbssep10}
+\refline{tbsoct20}
+\refgroup{News: The Daily Star}
+\refline{dsmay8}
+\refline{dsapr3}
+\refline{dsapr9}
+\refline{dsjun10}
+\refline{dsjun12}
+\refline{dssep1}
+\refline{dsdec5}
+\refgroup{News: The Financial Express}
+\refline{fejun28}
+\refline{fejul27}
+\refline{fesep15}
+
+\end{document}
